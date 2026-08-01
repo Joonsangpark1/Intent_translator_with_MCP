@@ -1,0 +1,6 @@
+nav2_lifecycle_manager/
+nav2_map_server/
+wego/
+**/__pycache__/
+scenarios/logs/
+*.pyc
